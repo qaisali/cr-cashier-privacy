@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#163430;--muted:#526b67;--teal:#00665f;--border:#c9e0db;--bg:#eff8f5}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 20px 44px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0 24px;flex-wrap:wrap}
+.logo{width:192px;max-width:100%;height:auto;display:block}
+h1{font-size:clamp(2rem,4vw,2.7rem);line-height:1.16;letter-spacing:-.025em;margin:8px 0}
+h2{font-size:1.26rem;margin:26px 0 12px}
+p{margin:0 0 16px}
+.intro,footer{color:var(--muted)}
+.notice{border-inline-start:4px solid #b78a3b;background:#fffaee;padding:10px 14px;border-radius:8px;color:#684e27;margin:0 0 20px}
+a{color:var(--teal);font-weight:600;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid #147d70;outline-offset:3px}
+.languages,.pdfs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px}
+.languages a,.pdfs a{display:block;background:white;padding:13px 15px;border:1px solid var(--border);border-radius:11px;text-decoration:none}
+.pdfs{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.languages a:hover,.pdfs a:hover{background:#d7eee8;border-color:#79b9ac}
+small{display:block;color:var(--muted);font-weight:400}
+details{border:1px solid var(--border);background:white;border-radius:12px;padding:0 16px;margin:0 0 10px}
+summary{font-size:1.06rem;font-weight:650;cursor:pointer;padding:15px 0}
+details[open] summary{color:var(--teal);border-bottom:1px solid var(--border);margin-bottom:14px}
+details p{margin:0 0 16px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--border);margin-top:32px;padding-top:16px}
+footer a{overflow-wrap:anywhere}
+@media(max-width:480px){main{padding:16px 14px 32px}.logo{width:155px}header{padding-bottom:16px}h1{font-size:1.8rem}}
+
+.steps{margin:0 0 16px;padding-inline-start:1.55rem}
+.steps li{padding-inline-start:.35rem;margin:0 0 12px;overflow-wrap:anywhere}
+.steps li::marker{font-weight:650;color:var(--teal)}
